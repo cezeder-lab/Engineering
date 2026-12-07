@@ -1,0 +1,25 @@
+objet            cas                       calcul A                   A  calcul B                   B  unité  écart (%)
+microstrip Z0    w=3.0 h=1.6 εr=4.4        HJ propre             50.617  scikit-rf             50.617  Ω         0.000
+microstrip Z0    w=3.0 h=1.6 εr=4.4        FD 2D extrap.         50.574  HJ                    50.617  Ω         0.086
+microstrip εeff  w=3.0 h=1.6 εr=4.4        FD 2D extrap.          3.325  HJ                     3.325  -         0.011
+microstrip Z0    w=0.5 h=0.2 εr=3.66       HJ propre             45.966  scikit-rf             45.966  Ω         0.000
+microstrip Z0    w=0.5 h=0.2 εr=3.66       FD 2D extrap.         45.913  HJ                    45.966  Ω         0.116
+microstrip εeff  w=0.5 h=0.2 εr=3.66       FD 2D extrap.          2.891  HJ                     2.889  -         0.046
+microstrip Z0    w=0.2 h=0.8 εr=10.2       HJ propre             82.723  scikit-rf             82.723  Ω         0.000
+microstrip Z0    w=0.2 h=0.8 εr=10.2       FD 2D extrap.         82.836  HJ                    82.723  Ω         0.137
+microstrip εeff  w=0.2 h=0.8 εr=10.2       FD 2D extrap.          6.309  HJ                     6.317  -         0.130
+stripline Z0     w=1.0 b=2.0 εr=3.0        FD 2D extrap.         57.955  Cohn exact            57.985  Ω         0.051
+stripline Z0     w=0.3 b=1.0 εr=4.4        FD 2D extrap.         61.630  Cohn exact            61.644  Ω         0.023
+stripline Z0     w=3.0 b=1.0 εr=2.2        FD 2D extrap.         18.437  Cohn exact            18.452  Ω         0.081
+CPWG Z0          w=1.0 s=0.2 h=1.6 εr=4.4  conforme propre       54.338  scikit-rf             54.338  Ω         0.000
+CPWG Z0          w=1.0 s=0.2 h=1.6 εr=4.4  FD 2D extrap.         54.477  conforme              54.338  Ω         0.255
+CPWG εeff        w=1.0 s=0.2 h=1.6 εr=4.4  FD 2D extrap.          2.753  conforme               2.756  -         0.105
+CPW Z0           w=0.5 s=0.1 h=1.0 εr=4.4  conforme propre       57.181  scikit-rf             57.181  Ω         0.000
+CPW Z0           w=0.5 s=0.1 h=1.0 εr=4.4  FD 2D extrap.         57.017  conforme              57.181  Ω         0.286
+CPW εeff         w=0.5 s=0.1 h=1.0 εr=4.4  FD 2D extrap.          2.670  conforme               2.663  -         0.280
+IIP3 cascade     2 étages cubiques         simulation 2 tons     27.959  formule               27.959  dBm       0.000
+NF cascade       3 dB à 290 K + LNA 1 dB   Friis                  4.000  identité L+F           4.000  dB        0.000
+Doppler          h=600 km, f=2 GHz, E≈30°  formule               39.911  dérivée numérique     39.911  kHz       0.000
+directivité ULA  N=16, λ/2, isotrope       intégration           12.041  10 log N              12.041  dBi       0.001
+SLL uniforme     N=128, λ/2                diagramme            -13.260  max |sinx/x|         -13.261  dB        0.013
+SLL Chebyshev    N=16, consigne −30 dB     diagramme            -30.000  consigne             -30.000  dB        0.000

@@ -1,0 +1,21 @@
+{
+  "_note": "Exemple illustratif pour tester le code : valeurs arbitraires, pas des données de projet, de datasheet ni d'AGC. Remplacer chaque valeur et sa source.",
+  "params": {
+    "f_hz": 2.0e9,
+    "altitude_m": 600e3,
+    "elevation_deg": 30,
+    "p_tx_dbw": 0.0,
+    "g_tx_dbi": 3.0,
+    "l_tx_db": 1.0,
+    "g_rx_dbi": 30.0,
+    "l_rx_db": 0.5,
+    "t_ant_k": 290,
+    "nf_lna_db": 1.5,
+    "losses_db": {"atmosphere": 0.3, "polarisation": 3.0, "pointage": 0.5},
+    "data_rate_bps": 100e3,
+    "required_ebn0_db": 3.0
+  },
+  "sources": {
+    "*": "exemple illustratif ; à remplacer"
+  }
+}

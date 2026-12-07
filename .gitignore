@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+# Dumps de simulation volumineux (openEMS, HFSS)
+*.h5
+*.vtr
+*.vtu
+*.aedtresults/
+*.aedt.lock
