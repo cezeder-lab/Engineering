@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+/* Enables the `dark:` variant based on a `.dark` class on <html>, toggled
+   from the darkMode setting, instead of only following the OS preference.
+   Scoped to screen media so a print/PDF export always renders in light
+   colors regardless of the current theme (and never clobbers the inline
+   task-bar/status colors that print output relies on). */
+@custom-variant dark {
+  @media screen {
+    &:where(.dark, .dark *) {
+      @slot;
+    }
+  }
+}
+
+:root {
+  color-scheme: light;
+}
+
+:root.dark {
+  color-scheme: dark;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  overscroll-behavior: none;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  height: 10px;
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #c7c9d1;
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a8abb6;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #3f4552;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #545b6b;
+}
+
+input, textarea {
+  font-family: inherit;
+}
+
+@media print {
+  html, body, #root {
+    height: auto;
+  }
+  /* Let the exported area grow to its full content height instead of
+     clipping to the on-screen scrollable viewport. */
+  #print-root, #print-root * {
+    overflow: visible !important;
+    height: auto !important;
+    max-height: none !important;
+  }
+}
